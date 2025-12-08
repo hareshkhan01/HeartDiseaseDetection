@@ -66,7 +66,7 @@ max_hr = st.number_input("Max Heart Rate", min_value=60, max_value=220)
 
 # NEW: ECG File Upload (.bin file)
 st.subheader("Upload ECG Data")
-ecg_file = st.file_uploader("Upload ECG file (.bin only)", type=["bin"])
+ecg_file = st.file_uploader("Upload ECG file (.dat only)", type=["dat"])
 
 if ecg_file is not None:
     st.success("ECG file uploaded successfully!")
